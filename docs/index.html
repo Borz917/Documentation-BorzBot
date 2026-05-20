@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Documentation BorzBot</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f1117;
+      color: #f5f5f5;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #5865f2, #8b5cf6);
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 38px;
+    }
+
+    header p {
+      margin-top: 10px;
+      color: #e5e7eb;
+    }
+
+    nav {
+      background: #151924;
+      padding: 15px;
+      text-align: center;
+      border-bottom: 1px solid #2a2f3a;
+    }
+
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #8b5cf6;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: auto;
+      padding: 30px 20px;
+    }
+
+    section {
+      background: #151924;
+      padding: 25px;
+      margin-bottom: 25px;
+      border-radius: 14px;
+      border: 1px solid #2a2f3a;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    }
+
+    h2 {
+      color: #8b5cf6;
+      margin-top: 0;
+    }
+
+    h3 {
+      color: #60a5fa;
+    }
+
+    code {
+      background: #0b0d13;
+      padding: 3px 7px;
+      border-radius: 6px;
+      color: #93c5fd;
+    }
+
+    .command {
+      background: #0b0d13;
+      border-left: 4px solid #5865f2;
+      padding: 12px;
+      margin: 10px 0;
+      border-radius: 8px;
+      font-family: monospace;
+    }
+
+    .warning {
+      background: rgba(239, 68, 68, 0.12);
+      border-left: 4px solid #ef4444;
+      padding: 12px;
+      border-radius: 8px;
+    }
+
+    .success {
+      background: rgba(34, 197, 94, 0.12);
+      border-left: 4px solid #22c55e;
+      padding: 12px;
+      border-radius: 8px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #9ca3af;
+      border-top: 1px solid #2a2f3a;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>📘 Documentation BorzBot</h1>
+    <p>Guide officiel pour installer, configurer et utiliser BorzBot.</p>
+  </header>
+
+  <nav>
+    <a href="#presentation">Présentation</a>
+    <a href="#installation">Installation</a>
+    <a href="#configuration">Configuration</a>
+    <a href="#tickets">Tickets</a>
+    <a href="#moderation">Modération</a>
+    <a href="#problemes">Problèmes</a>
+  </nav>
+
+  <main>
+
+    <section id="presentation">
+      <h2>🤖 Présentation</h2>
+      <p>
+        BorzBot est un bot Discord de modération et de gestion conçu pour aider les serveurs à mieux s’organiser.
+      </p>
+
+      <p>Fonctionnalités principales :</p>
+      <ul>
+        <li>Commandes de modération</li>
+        <li>Système de tickets</li>
+        <li>Logs de modération</li>
+        <li>Anti-link</li>
+        <li>Anti-spam</li>
+        <li>Anti-insulte</li>
+        <li>Configuration par serveur</li>
+        <li>Dashboard en développement</li>
+      </ul>
+    </section>
+
+    <section id="installation">
+      <h2>🚀 Installation</h2>
+
+      <h3>1. Inviter BorzBot</h3>
+      <p>
+        Invite BorzBot sur ton serveur avec les permissions nécessaires.
+      </p>
+
+      <div class="warning">
+        Important : le rôle de BorzBot doit être placé au-dessus des rôles qu’il doit gérer.
+      </div>
+
+      <h3>2. Permissions recommandées</h3>
+      <ul>
+        <li>Gérer les messages</li>
+        <li>Gérer les rôles</li>
+        <li>Gérer les salons</li>
+        <li>Expulser des membres</li>
+        <li>Bannir des membres</li>
+        <li>Voir les salons</li>
+        <li>Envoyer des messages</li>
+        <li>Lire l’historique des messages</li>
+        <li>Utiliser les commandes d’application</li>
+      </ul>
+    </section>
+
+    <section id="configuration">
+      <h2>⚙️ Configuration</h2>
+
+      <p>
+        Après avoir invité le bot, utilise les commandes de configuration.
+      </p>
+
+      <div class="command">/setupbot</div>
+      <p>Configure les éléments principaux du bot sur le serveur.</p>
+
+      <div class="command">/ticketsubjects add</div>
+      <p>Ajoute un sujet de ticket avec un emoji, une description et un salon de logs.</p>
+
+      <div class="command">/ticketsubjects list</div>
+      <p>Affiche les sujets de tickets configurés.</p>
+
+      <div class="command">/sendticketpanel</div>
+      <p>Envoie le panel permettant aux membres d’ouvrir un ticket.</p>
+
+      <div class="command">/setlinks</div>
+      <p>Configure les liens importants du serveur.</p>
+
+      <div class="command">/sendlinks</div>
+      <p>Envoie l’embed contenant les liens utiles.</p>
+    </section>
+
+    <section id="tickets">
+      <h2>🎫 Système de tickets</h2>
+
+      <p>
+        Le système de tickets permet aux membres de contacter le support facilement.
+      </p>
+
+      <h3>Commandes utiles</h3>
+
+      <div class="command">/ticketsubjects add label:Bug emoji:🐞 description:Signaler un bug log:#logs-bug</div>
+
+      <div class="command">/ticketsubjects list</div>
+
+      <div class="command">/sendticketpanel</div>
+
+      <p>
+        Quand un utilisateur ouvre un ticket, un salon privé est créé automatiquement.
+      </p>
+
+      <p>
+        Le staff peut ensuite prendre en charge le ticket ou le fermer avec une raison.
+      </p>
+    </section>
+
+    <section id="moderation">
+      <h2>🛡️ Commandes de modération</h2>
+
+      <div class="command">/ban</div>
+      <p>Bannir un membre du serveur.</p>
+
+      <div class="command">/unban</div>
+      <p>Débannir un utilisateur.</p>
+
+      <div class="command">/kick</div>
+      <p>Expulser un membre du serveur.</p>
+
+      <div class="command">/warn</div>
+      <p>Ajouter un avertissement à un membre.</p>
+
+      <div class="command">/unwarn</div>
+      <p>Retirer un avertissement.</p>
+
+      <div class="command">/warnlist</div>
+      <p>Voir les avertissements d’un membre.</p>
+
+      <div class="command">/mute</div>
+      <p>Rendre un membre muet temporairement.</p>
+
+      <div class="command">/unmute</div>
+      <p>Retirer le mute d’un membre.</p>
+    </section>
+
+    <section id="problemes">
+      <h2>❌ Problèmes fréquents</h2>
+
+      <h3>Le bot ne répond pas</h3>
+      <ul>
+        <li>Vérifie que le bot est bien en ligne.</li>
+        <li>Vérifie que les commandes slash sont déployées.</li>
+        <li>Vérifie les permissions du bot.</li>
+      </ul>
+
+      <h3>Le bot ne peut pas gérer un rôle</h3>
+      <p>
+        Place le rôle de BorzBot au-dessus du rôle qu’il doit gérer.
+      </p>
+
+      <h3>Les tickets ne se créent pas</h3>
+      <ul>
+        <li>Vérifie que la catégorie ticket est configurée.</li>
+        <li>Vérifie que le rôle staff est configuré.</li>
+        <li>Vérifie que les sujets de tickets existent.</li>
+      </ul>
+
+      <h3>Erreur MongoDB</h3>
+      <p>
+        Vérifie que ton lien MongoDB est correct dans ton fichier <code>.env</code>.
+      </p>
+    </section>
+
+    <section>
+      <h2>💬 Support</h2>
+      <p>
+        Si tu as besoin d’aide, rejoins le serveur support officiel de BorzBot.
+      </p>
+
+      <div class="success">
+        Pense toujours à envoyer le message d’erreur complet quand tu demandes de l’aide.
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2026 BorzBot — Documentation officielle
+  </footer>
+
+</body>
+</html>
